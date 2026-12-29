@@ -22,6 +22,7 @@ cmp -s "$REPO_DIR/uv/uv.toml" "$HOME/.config/uv/uv.toml" || {
 [ -f "$HOME/.gemini/config/rules/python-uv.md" ] || { echo "FAIL: missing python-uv.md rule" >&2; exit 1; }
 [ -f "$HOME/.gemini/config/rules/code-reviewer-soul.md" ] || { echo "FAIL: missing code-reviewer-soul.md rule" >&2; exit 1; }
 [ -f "$HOME/.gemini/config/rules/secret-and-pii-guard.md" ] || { echo "FAIL: missing secret-and-pii-guard.md rule" >&2; exit 1; }
+[ -f "$HOME/.gemini/config/rules/ci-and-test-hygiene.md" ] || { echo "FAIL: missing ci-and-test-hygiene.md rule" >&2; exit 1; }
 [ -f "$HOME/.gemini/config/hooks.json" ] || { echo "FAIL: missing hooks.json" >&2; exit 1; }
 [ -x "$HOME/.config/git/hooks/pre-commit" ] || { echo "FAIL: missing global git pre-commit hook" >&2; exit 1; }
 [ -x "$HOME/.config/git/hooks/commit-msg" ] || { echo "FAIL: missing global git commit-msg hook" >&2; exit 1; }

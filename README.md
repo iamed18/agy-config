@@ -13,6 +13,7 @@ Declarative, idempotent global configuration for Antigravity (AGY) and `uv`-base
   - `agy/rules/vcs-commit-attribution.md` → `~/.gemini/config/rules/vcs-commit-attribution.md` (`always_on`)
   - `agy/rules/flash-delegation.md` → `~/.gemini/config/rules/flash-delegation.md` (`always_on`)
   - `agy/rules/code-reviewer-soul.md` → `~/.gemini/config/rules/code-reviewer-soul.md` (`always_on`)
+  - `agy/rules/ci-and-test-hygiene.md` → `~/.gemini/config/rules/ci-and-test-hygiene.md` (`model_decision`)
   - `agy/skills/agy-config-sync/SKILL.md` → `~/.gemini/config/skills/agy-config-sync/SKILL.md`
   - `agy/skills/flash-delegation/SKILL.md` → `~/.gemini/config/skills/flash-delegation/SKILL.md`
   - `agy/skills/torvalds-reviewer-soul/SKILL.md` → `~/.gemini/config/skills/torvalds-reviewer-soul/SKILL.md`
